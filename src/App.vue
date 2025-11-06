@@ -1,7 +1,9 @@
-<script setup></script>
+<script setup>
+import Counter from "./Counter.vue";
+</script>
 
 <template>
-  <h1>Vue works</h1>
+  <Counter></Counter>
 </template>
 
 <style scoped></style>
